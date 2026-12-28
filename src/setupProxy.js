@@ -41,7 +41,7 @@ module.exports = function (app) {
                     'Content-Type': 'application/json',
                 },
                 body: JSON.stringify({
-                    model: 'google/gemma-3n-E4B-it:together',
+                    model: 'google/gemma-3-4b-it',
                     messages: [
                         { role: 'system', content: SYSTEM_PROMPT },
                         ...recentMessages,
