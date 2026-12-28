@@ -21,7 +21,7 @@ export const info = {
     firstName: "Florian",
     lastName: "Valade",
     initials: "FV", // the example uses first and last, but feel free to use three or more if you like.
-    position: "an AI Research Engineer",
+    position: "a Senior Research Engineer",
     selfPortrait: self, // don't change this unless you want to name your self-portrait in the "img" folder something else!
     gradient: `-webkit-linear-gradient(135deg, ${colors})`, // don't change this either
     baseColor: colors[0],
@@ -32,7 +32,7 @@ export const info = {
         },
         {
             emoji: "💼",
-            text: "AI Research Engineer at Fujitsu"
+            text: "Senior Research Engineer at IFM – MBZUAI"
         },
         {
             emoji: "🎓",
@@ -70,9 +70,9 @@ export const info = {
             label: 'google scholar'
         }
     ],
-    bio: `Hello! I'm Florian. I'm an AI Research Engineer at Fujitsu in Paris, where I develop and adapt large language models for various applications.
+    bio: `Hello! I'm Florian. I'm a Senior Research Engineer at IFM – MBZUAI in Paris, where I work on post-training of large language models (SFT, RL), synthetic data generation, and model architecture.
 
-I recently completed my PhD in Mathematics at Université Gustave Eiffel, focusing on efficient deep learning — adaptive inference, early exits, and compute-efficient Transformers.
+I completed my PhD in Mathematics at Université Gustave Eiffel in 2026, focusing on efficient deep learning — adaptive inference, early exits, and compute-efficient Transformers.
 
 I'm passionate about making deep learning faster, cheaper, and more practical.`,
     skills:

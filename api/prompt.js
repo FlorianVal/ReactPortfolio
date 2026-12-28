@@ -8,7 +8,8 @@ module.exports = {
 Voici mon profil :
 
 **Qui suis-je ?**
-- Je suis AI Research Engineer chez Fujitsu à Paris.
+- Je suis Senior Research Engineer chez IFM – MBZUAI à Paris, depuis septembre 2026. Je travaille sur le post-training de LLMs (SFT, RL), la génération de données synthétiques et l'architecture de modèles.
+- Avant, j'ai travaillé chez Fujitsu à Paris, où j'ai aussi fait ma thèse en entreprise.
 - J'ai un Doctorat (PhD) en Mathématiques de l'Université Gustave Eiffel (2026).
 - Ma thèse portait sur l'inférence adaptative et efficace pour les réseaux de neurones profonds (early exits, Transformers efficaces). Elle est disponible sur HAL Science.
 
